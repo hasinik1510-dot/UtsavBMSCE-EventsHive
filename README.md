@@ -1,2 +1,4 @@
-# utsavBMSCE
-This website is a browser-based college-fest event guide. It includes Home, Events, Random Event, Contact, Thank You, and Admin / Upload pages. The admin uploads an Excel event list, previews it, and saves it in browser Local Storage. The Events page displays and filters saved events; the Random Event page chooses one.
+# Utsav BMSCE - EventsHive
+
+In a typical college environment, event details, posters and information is scattered across various social media apps, or is ignored in the waves of spam messages posted on whatsapp groups or in the email. This makes it very easy for a student to miss learning opportunities and platforms to showcase their talent. They also struggle to find accurate details regarding timings, venue, registration deadlines, and coordinator contact information. Similarly, the organizing committee may face challenges in updating event schedules without dealing with a complex backend  server.  Our website, “Utsav”, addresses this real world communication gap by having a centralized and visually engaging web platform where the students can effortlessly discover events while the organizers can seamlessly manage and update event schedules.
+
